@@ -21,8 +21,6 @@ brew "aws-sso-util"
 brew "awscli"
 # Simple command-line tool to read AWS CloudWatch logs
 brew "awslogs"
-# Microsoft Azure CLI 2.0
-brew "azure-cli"
 # XML-based font configuration API for X Windows
 brew "fontconfig"
 # Core application library for C
@@ -166,6 +164,8 @@ cask "aerospace"
 cask "alacritty"
 # Android SDK component
 cask "android-platform-tools"
+# Microsoft Azure CLI 2.0
+cask "azure-cli"
 # Compact TeX distribution as alternative to the full TeX Live / MacTeX
 cask "basictex"
 # Display management tool
