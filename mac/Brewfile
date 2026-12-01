@@ -1,11 +1,14 @@
 tap "asmvik/formulae", "https://github.com/asmvik/homebrew-formulae.git"
 tap "azure/functions"
 tap "hashicorp/tap"
+tap "kadirmetin/nuvio", "https://github.com/kadirmetin/homebrew-nuvio"
 tap "homebrew/bundle"
 tap "homebrew/services"
 tap "microsoft/git"
 tap "my-monkeys/tap"
 tap "nikitabobko/tap"
+# Static checker for GitHub Actions workflow files
+brew "actionlint"
 # Codec library for encoding and decoding AV1 video streams
 brew "aom"
 # Extendable version manager with support for Ruby, Node.js, Erlang & more
@@ -52,6 +55,8 @@ brew "docutils"
 brew "jpeg-xl"
 # Library for encoding and decoding .avif files
 brew "libavif"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
 # GitHub command-line tool
 brew "gh"
 # OpenType text shaping engine
@@ -88,12 +93,16 @@ brew "jq"
 brew "kubernetes-cli"
 # LLM inference in C/C++
 brew "llama.cpp"
+# Postgres C API library
+brew "libpq"
 # Package manager for the Lua programming language
 brew "luarocks"
 # Bare libuv bindings for lua
 brew "luv"
 # Simple tool to make locally trusted development certificates
 brew "mkcert"
+# Deep clean and optimize your Mac
+brew "mole"
 # Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
 # Create, run, and share large language models (LLMs)
@@ -126,8 +135,12 @@ brew "saml2aws"
 brew "sqlc"
 # SQL linter and auto-formatter for Humans
 brew "sqlfluff"
+# Easiest, most secure way to use WireGuard and 2FA
+brew "tailscale"
 # Organize software neatly under a single directory tree (e.g. /usr/local)
 brew "stow"
+# Terminal multiplexer
+brew "tmux"
 # Code-search similar to ack
 brew "the_silver_searcher"
 # Watch files and take action when they change
@@ -151,12 +164,18 @@ cask "adobe-acrobat-reader"
 cask "aerospace"
 # GPU-accelerated terminal emulator
 cask "alacritty"
+# Android SDK component
+cask "android-platform-tools"
 # Compact TeX distribution as alternative to the full TeX Live / MacTeX
 cask "basictex"
+# Display management tool
+cask "betterdisplay"
 # Desktop password and login vault
 cask "bitwarden"
 # Video editing and image design platform
 cask "capcut"
+# Screenshot and screen recording tool
+cask "capso"
 # Automated testing of webapps for Google Chrome
 cask "chromedriver"
 # Anthropic's official Claude AI desktop app
@@ -172,8 +191,6 @@ cask "figma"
 # Web browser
 cask "firefox"
 cask "font-jetbrains-mono-nerd-font"
-# Bridge helper for fx_cast Firefox extension to enable Chromecast support
-cask "fx-cast-bridge"
 # Update maps and software, sync with Garmin Connect and register your device
 cask "garmin-express"
 # Fast, native terminal emulator
@@ -200,8 +217,12 @@ cask "microsoft-teams"
 cask "nordvpn"
 # Open-source software for live streaming and screen recording
 cask "obs"
+# Media client for browsing, collecting, downloading, and streaming
+cask "kadirmetin/nuvio/nuvio"
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
+# Android file transfer
+cask "openmtp"
 # Identity verification provider
 cask "okta-verify"
 # Get up and running with large language models locally
@@ -223,6 +244,8 @@ cask "slack"
 cask "spotify"
 # Real time file synchronisation software
 cask "syncthing-app"
+# Open-source BitTorrent client
+cask "transmission"
 # Open-source code editor
 cask "visual-studio-code"
 # Native desktop client for WhatsApp
