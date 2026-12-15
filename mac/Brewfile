@@ -1,12 +1,12 @@
 tap "asmvik/formulae", "https://github.com/asmvik/homebrew-formulae.git"
 tap "azure/functions"
 tap "hashicorp/tap"
-tap "kadirmetin/nuvio", "https://github.com/kadirmetin/homebrew-nuvio"
 tap "homebrew/bundle"
 tap "homebrew/services"
+tap "kadirmetin/nuvio", trusted: true
 tap "microsoft/git"
 tap "my-monkeys/tap"
-tap "nikitabobko/tap"
+tap "nikitabobko/tap", trusted: true
 # Static checker for GitHub Actions workflow files
 brew "actionlint"
 # Codec library for encoding and decoding AV1 video streams
@@ -49,12 +49,10 @@ brew "docker-compose"
 brew "docker-credential-helper"
 # Text processing system for reStructuredText
 brew "docutils"
-# New file format for still image compression
-brew "jpeg-xl"
-# Library for encoding and decoding .avif files
-brew "libavif"
 # Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
+# Library for encoding and decoding .avif files
+brew "libavif"
 # GitHub command-line tool
 brew "gh"
 # OpenType text shaping engine
@@ -85,14 +83,16 @@ brew "herdr"
 brew "openjdk"
 # Java language specific implementation of the Language Server Protocol
 brew "jdtls"
+# New file format for still image compression
+brew "jpeg-xl"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
 # Kubernetes command-line interface
 brew "kubernetes-cli"
-# LLM inference in C/C++
-brew "llama.cpp"
 # Postgres C API library
 brew "libpq"
+# LLM inference in C/C++
+brew "llama.cpp"
 # Package manager for the Lua programming language
 brew "luarocks"
 # Bare libuv bindings for lua
@@ -133,14 +133,14 @@ brew "saml2aws"
 brew "sqlc"
 # SQL linter and auto-formatter for Humans
 brew "sqlfluff"
-# Easiest, most secure way to use WireGuard and 2FA
-brew "tailscale"
 # Organize software neatly under a single directory tree (e.g. /usr/local)
 brew "stow"
-# Terminal multiplexer
-brew "tmux"
+# Easiest, most secure way to use WireGuard and 2FA
+brew "tailscale"
 # Code-search similar to ack
 brew "the_silver_searcher"
+# Terminal multiplexer
+brew "tmux"
 # Watch files and take action when they change
 brew "watchman"
 # General-purpose lossless data-compression library
@@ -159,7 +159,8 @@ brew "zsh-syntax-highlighting"
 cask "1password"
 # View, print, and comment on PDF documents
 cask "adobe-acrobat-reader"
-cask "aerospace"
+# AeroSpace is an i3-like tiling window manager for macOS
+cask "nikitabobko/tap/aerospace"
 # GPU-accelerated terminal emulator
 cask "alacritty"
 # Android SDK component
@@ -170,7 +171,7 @@ cask "azure-cli"
 cask "basictex"
 # Display management tool
 cask "betterdisplay"
-# Desktop password and login vault
+# Open source desktop password manager with encrypted vault and autofilling
 cask "bitwarden"
 # Video editing and image design platform
 cask "capcut"
@@ -190,10 +191,11 @@ cask "discord"
 cask "figma"
 # Web browser
 cask "firefox"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
 # Update maps and software, sync with Garmin Connect and register your device
 cask "garmin-express"
-# Fast, native terminal emulator
+# Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
 # Cross-platform Git credential storage for multiple hosting providers
 cask "git-credential-manager"
@@ -209,24 +211,26 @@ cask "jiggler"
 cask "kap"
 # Discover, download, and run local LLMs
 cask "lm-studio"
+# Support for Logitech G gear
+cask "logitech-g-hub"
 # Provides updates to various Microsoft products
 cask "microsoft-auto-update"
 # Meet, chat, call, and collaborate in just one place
 cask "microsoft-teams"
 # VPN client for secure internet access and private browsing
 cask "nordvpn"
-# Open-source software for live streaming and screen recording
-cask "obs"
 # Media client for browsing, collecting, downloading, and streaming
 cask "kadirmetin/nuvio/nuvio"
+# Open-source software for live streaming and screen recording
+cask "obs"
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
-# Android file transfer
-cask "openmtp"
 # Identity verification provider
 cask "okta-verify"
 # Get up and running with large language models locally
 cask "ollama-app"
+# Android file transfer
+cask "openmtp"
 # macOS dictation with local Whisper/Parakeet transcription
 cask "my-monkeys/tap/opensuperwhisper", trusted: true
 # Pomodoro timer
@@ -326,6 +330,7 @@ vscode "vue.volar"
 vscode "wakatime.vscode-wakatime"
 vscode "wayou.vscode-todo-highlight"
 vscode "zhuangtongfa.material-theme"
+npm "@modelcontextprotocol/server-filesystem"
 npm "ccusage"
 npm "corepack"
 npm "docx"
