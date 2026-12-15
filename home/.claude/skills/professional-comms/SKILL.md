@@ -48,7 +48,7 @@ Write emails and Slack messages that are direct, concise, and casually warm.
 > Happy to jump on a quick call if easier.
 >
 > Cheers,
-> Jason
+> Alex
 
 **Slack message:**
 > Hey - quick heads up: the deploy is pushed to tomorrow morning. I'll ping you once it's live.

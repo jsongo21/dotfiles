@@ -31,4 +31,4 @@
 
 - Skills with `disable-model-invocation: true` are hidden from the skill list and the Skill tool refuses them. Missing from the list does not mean missing
 - To confirm a skill exists, look in `~/.claude/skills/` and `<repo>/.claude/skills/`
-- When the user names such a skill (`/to-tickets`, `/grill-with-docs`, `/factory`), do not say it does not exist and do not replicate its workflow. Say the user must type it at the start of a message, as `/<name> <args>`. A slash command in the middle of a sentence does not run
+- When the user names such a skill (`/to-tickets`, `/grill-with-docs`), do not say it does not exist and do not replicate its workflow. Say the user must type it at the start of a message, as `/<name> <args>`. A slash command in the middle of a sentence does not run
