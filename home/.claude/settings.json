@@ -206,9 +206,10 @@
     }
   },
   "tui": "fullscreen",
+  "autoMemoryEnabled": false,
   "skipDangerousModePermissionPrompt": true,
   "theme": "custom:my-theme",
   "editorMode": "vim",
   "remoteControlAtStartup": true,
-  "autoMemoryEnabled": false
+  "agentPushNotifEnabled": true
 }
